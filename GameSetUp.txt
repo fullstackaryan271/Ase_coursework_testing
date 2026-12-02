@@ -1,0 +1,8 @@
+frameWidth, 360
+frameHeight, 640
+birdWidth, 34
+birdHeight, 24
+gravity, 1
+pipesInterval, 1.5
+frameRate, 60
+userBoost, 9
